@@ -8,7 +8,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-API_BASE_URL = "https://ai-interview.azzurrohotels.com/api/hotel/v1"
+API_BASE_URL = "https://api.example.com/api/hotel/v1"
 POLL_SECONDS = 0.5
 REQUEST_INTERVAL = 0.22
 
